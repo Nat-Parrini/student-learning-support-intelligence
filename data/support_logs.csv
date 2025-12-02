@@ -1,0 +1,11 @@
+ticket_id,student_id,issue_type,resolution_time_minutes,resolved_by,escalated,satisfaction_score
+T001,S001,Technical Issue,15,AI,No,4
+T002,S002,Content Confusion,42,Human,Yes,3
+T003,S003,Progress Question,5,AI,No,5
+T004,S004,Account Help,25,Human,No,4
+T005,S005,Technical Issue,60,Human,Yes,2
+T006,S006,Content Confusion,8,AI,No,5
+T007,S007,Progress Question,12,AI,No,4
+T008,S008,Account Help,30,Human,Yes,3
+T009,S009,Technical Issue,18,AI,No,5
+T010,S010,Content Confusion,45,Human,Yes,3

@@ -1,0 +1,11 @@
+student_id,recommended_study_plan,ai_confidence,accepted,recent_improvement
+S001,Increase weekly study to 7 hours,0.82,Yes,Moderate
+S002,Retake algebra basics module,0.65,No,None
+S003,Practice exam papers twice a week,0.91,Yes,High
+S004,Focus on reading comprehension drills,0.78,Yes,Moderate
+S005,Add two extra study sessions per week,0.60,No,None
+S006,Continue current study routine,0.94,Yes,High
+S007,Increase math problem sets by 20%,0.74,Yes,Moderate
+S008,Complete foundation concepts first,0.55,No,None
+S009,Add timed writing practice sessions,0.88,Yes,High
+S010,Review note-taking techniques,0.71,Yes,Low
